@@ -1,0 +1,58 @@
+[00:00:01.425] Server  LOG     ✓ Ready in 1073ms
+[00:00:16.854] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:45.675] Server  LOG     ✓ Compiled in 1044ms
+[00:05:56.658] Server  LOG     ✓ Compiled in 632ms
+[00:11:40.414] Server  LOG     ✓ Compiled in 167ms
+[00:11:44.223] Server  LOG     ✓ Compiled in 153ms
+[00:13:28.981] Browser ERROR   ./lib/api.ts:30:12
+Parsing ecmascript source code failed
+  28 |     title: "Model Fushion",
+  29 |     type: "rent",
+> 30 |     price: ,
+     |            ^
+  31 |     location: "Bogor, Jawa Barat",
+  32 |     beds: 4,
+  33 |     baths: 3,
+
+Expression expected
+
+Import trace:
+  Server Component:
+    ./lib/api.ts
+    ./app/page.tsx
+[00:13:29.541] Server  LOG     ✓ Compiled in 110ms
+[00:13:34.022] Server  LOG     ✓ Compiled in 160ms
+[00:13:37.985] Browser ERROR   ./lib/api.ts:30:16
+Parsing ecmascript source code failed
+  28 |     title: "Model Fushion",
+  29 |     type: "rent",
+> 30 |     price: 98,0,
+     |                ^
+  31 |     location: "Bogor, Jawa Barat",
+  32 |     beds: 4,
+  33 |     baths: 3,
+
+Unexpected token `,`. Expected identifier
+
+Import trace:
+  Server Component:
+    ./lib/api.ts
+    ./app/page.tsx
+[00:13:38.982] Browser ERROR   ./lib/api.ts:30:15
+Parsing ecmascript source code failed
+  28 |     title: "Model Fushion",
+  29 |     type: "rent",
+> 30 |     price: 98,,
+     |               ^
+  31 |     location: "Bogor, Jawa Barat",
+  32 |     beds: 4,
+  33 |     baths: 3,
+
+Unexpected token `,`. Expected identifier, string literal, numeric literal or [ for the computed key
+
+Import trace:
+  Server Component:
+    ./lib/api.ts
+    ./app/page.tsx
+[00:13:42.419] Server  LOG     ✓ Compiled in 171ms
+[00:39:58.790] Server  LOG     ✓ Compiled in 763ms

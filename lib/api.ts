@@ -1,0 +1,140 @@
+// lib/api.ts
+export const siteConfig = {
+  name: "RUMAH IBU",
+  tagline: "Temukan Rumah Impian Anda di Malaysia",
+  themeColor: "indigo",
+  currency: "MYR",
+  currencySymbol: "RM",
+  paymentEnabled: true,
+  contactEmail: "rumahibu@gmail.com"
+};
+
+export interface Property {
+  id: number;
+  title: string;
+  type: 'buy' | 'rent';
+  price: number;
+  location: string;
+  beds: number;
+  baths: number;
+  area: number;
+  image: string;
+  description: string;
+  gallery?: string[];
+}
+
+export const properties: Property[] = [
+  {
+    id: 1,
+    title: "Model Fushion",
+    type: "buy",
+    price: 98000,
+    location: "Shah Alam, Selangor",
+    beds: 2,
+    baths: 1,
+    area: 540,
+    image: "https://rumahibu.my/wp-content/uploads/2025/08/45-1536x1024.png",
+    description: "Villa modern dengan pemandangan pegunungan yang sejuk.",
+     gallery: [
+      "https://rumahibu.my/wp-content/uploads/2025/08/7-1-1536x1024.png"
+    ]
+  },
+  {
+    id: 2,
+    title: "Model Compression",
+    type: "buy",
+    price: 111000,
+    location: "Petaling Jaya, Selangor",
+    beds: 3,
+    baths: 1,
+    area: 90,
+    image: "https://rumahibu.my/wp-content/uploads/2025/08/46-1536x1024.png",
+    description: "Apartemen mewah di pusat kota dengan fasilitas lengkap."
+  },
+  {
+    id: 3,
+    title: "Model Elation",
+    type: "buy",
+    price: 138000,
+    location: "Johor Bahru, Johor",
+    beds: 3,
+    baths: 2,
+    area: 120,
+    image: "https://rumahibu.my/wp-content/uploads/2025/08/47-1536x1024.png",
+    description: "Desain minimalis kontemporer dengan taman belakang."
+  },
+  {
+    id: 4,
+    title: "Model Evolution",
+    type: "buy",
+    price: 141000,
+    location: "George Town, Penang",
+    beds: 4,
+    baths: 2,
+    area: 60,
+    image: "https://rumahibu.my/wp-content/uploads/2025/08/48-1536x1024.png",
+    description: "Loft industrial yang stylish, cocok untuk anak muda."
+  },
+   {
+    id: 5,
+    title: "Loft Industrial",
+    type: "buy",
+    price: 148000,
+    location: "Kemang, Jakarta Selatan",
+    beds: 3,
+    baths: 2,
+    area: 60,
+    image: "https://rumahibu.my/wp-content/uploads/2025/08/49-1536x1024.png",
+    description: "Loft industrial yang stylish, cocok untuk anak muda."
+  },
+   {
+    id: 6,
+    title: "Loft Industrial",
+    type: "buy",
+    price: 171000,
+    location: "Kemang, Jakarta Selatan",
+    beds: 4,
+    baths: 2,
+    area: 60,
+    image: "https://rumahibu.my/wp-content/uploads/2025/08/50-1536x1024.png",
+    description: "Loft industrial yang stylish, cocok untuk anak muda."
+  },
+   {
+    id: 7,
+    title: "Loft Industrial",
+    type: "buy",
+    price: 148000,
+    location: "Kemang, Jakarta Selatan",
+    beds: 4,
+    baths: 3,
+    area: 60,
+    image: "https://rumahibu.my/wp-content/uploads/2025/08/51-1536x1024.png",
+    description: "Loft industrial yang stylish, cocok untuk anak muda."
+  },
+   {
+    id: 8,
+    title: "Loft Industrial",
+    type: "buy",
+    price: 238000,
+    location: "Kemang, Jakarta Selatan",
+    beds: 4,
+    baths: 3,
+    area: 60,
+    image: "https://rumahibu.my/wp-content/uploads/2025/08/52-1536x1024.png",
+    description: "Loft industrial yang stylish, cocok untuk anak muda."
+  },
+
+  {
+    id: 9,
+    title: "Model Asik",
+    type: "buy",
+    price: 248000,
+    location: "Kemang, Jakarta Selatan",
+    beds: 5,
+    baths: 4,
+    area: 780,
+    image: "data:image/jpeg;base64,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",
+    description: "Loft industrial yang stylish, cocok untuk anak muda."
+  }
+
+];
