@@ -28,7 +28,7 @@ export const properties = [
     bedrooms: 3,
     bathrooms: 2,
     buildingSize : "2000",
-    landSize: "1,200 sqft",
+    landSize: "540 sqft",
     yearBuilt : 2026
   },
   {
